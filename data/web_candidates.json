@@ -25,7 +25,7 @@
       "Muenchen se pominje; radijus 15 km NIJE potvrdjen"
     ],
     "review": true,
-    "status": "Web kandidat: rucna provera",
+    "status": "Stari web kandidat: nije ponovo pronadjen",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-10-15T12:17:46.087922+00:00",
     "last_seen": "2026-12-01T06:15:15.842435+00:00",
@@ -133,8 +133,8 @@
     "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-10-15T12:17:46.087922+00:00",
-    "last_seen": "2026-12-01T06:15:15.842435+00:00",
-    "last_checked": "2026-12-01T06:15:15.842435+00:00",
+    "last_seen": "2026-12-02T03:00:48.853025+00:00",
+    "last_checked": "2026-12-02T03:00:48.853025+00:00",
     "scope": "local",
     "source": "Jooble",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
@@ -270,7 +270,7 @@
       "Potpuni remote i pravo rada iz Nemacke proveriti"
     ],
     "review": true,
-    "status": "Web kandidat: rucna provera",
+    "status": "Stari web kandidat: nije ponovo pronadjen",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-10-15T12:17:46.087922+00:00",
     "last_seen": "2026-12-01T06:15:15.842435+00:00",
@@ -480,7 +480,7 @@
       "Muenchen se pominje; radijus 15 km NIJE potvrdjen"
     ],
     "review": true,
-    "status": "Web kandidat: rucna provera",
+    "status": "Stari web kandidat: nije ponovo pronadjen",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-10-17T05:05:05.281562+00:00",
     "last_seen": "2026-12-01T06:15:15.842435+00:00",
@@ -515,7 +515,7 @@
       "Potpuni remote i pravo rada iz Nemacke proveriti"
     ],
     "review": true,
-    "status": "Web kandidat: rucna provera",
+    "status": "Stari web kandidat: nije ponovo pronadjen",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-10-17T21:32:28.147587+00:00",
     "last_seen": "2026-12-01T06:15:15.842435+00:00",
@@ -937,7 +937,7 @@
       "Muenchen se pominje; radijus 15 km NIJE potvrdjen"
     ],
     "review": true,
-    "status": "Web kandidat: rucna provera",
+    "status": "Stari web kandidat: nije ponovo pronadjen",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-10-29T00:05:25.884412+00:00",
     "last_seen": "2026-12-01T06:15:15.842435+00:00",
@@ -1220,8 +1220,8 @@
     "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-11-11T09:35:47.523379+00:00",
-    "last_seen": "2026-12-01T06:15:15.842435+00:00",
-    "last_checked": "2026-12-01T06:15:15.842435+00:00",
+    "last_seen": "2026-12-02T03:00:48.853025+00:00",
+    "last_checked": "2026-12-02T03:00:48.853025+00:00",
     "scope": "national",
     "source": "Indeed",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
@@ -1533,13 +1533,48 @@
       "Muenchen se pominje; radijus 15 km NIJE potvrdjen"
     ],
     "review": true,
-    "status": "Stari web kandidat: nije ponovo pronadjen",
+    "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-11-29T00:06:26.929872+00:00",
-    "last_seen": "2026-11-29T00:06:26.929872+00:00",
-    "last_checked": "2026-11-29T00:06:26.929872+00:00",
+    "last_seen": "2026-12-02T03:00:48.853025+00:00",
+    "last_checked": "2026-12-02T03:00:48.853025+00:00",
     "scope": "local",
     "source": "Indeed",
+    "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
+  },
+  "web:beff340b8ac1d6bd1f2ee1e7": {
+    "id": "web:beff340b8ac1d6bd1f2ee1e7",
+    "title": "CHARLOTTE TIBANA - CHARLOTTE TIBANA ATTORNEYS | LinkedInMinijob IT-Support & Geräteverwaltung (m/w/d)100 Jobs für It Support in München, Bayern, Deutschland",
+    "company": "Nije potvrdjeno; izvor: LinkedIn",
+    "location": "Muenchen: tekstualni signal",
+    "distance_km": null,
+    "work_mode": "Nije potvrdjeno",
+    "job_type": "Minijob pomenut u indeksu: proveriti",
+    "required_skills": "Nisu preuzeti puni uslovi; otvori original",
+    "matched_skills": [
+      "support"
+    ],
+    "schedule_evidence": [],
+    "remote_evidence": [],
+    "language_and_licence": [],
+    "pay": "Nije potvrdjeno",
+    "published": "",
+    "source_url": "https://za.linkedin.com/in/charlotte-tibana-32626527a",
+    "apply_url": "https://za.linkedin.com/in/charlotte-tibana-32626527a",
+    "apply_type": "Rezultat sa LinkedIn; moze biti oglas ili lista rezultata",
+    "warnings": [
+      "Rezultat web pretrage, ne provereni aktivni oglas",
+      "Kompanija, tip ugovora i uslovi nisu nezavisno potvrdjeni",
+      "Muenchen se pominje; radijus 15 km NIJE potvrdjen"
+    ],
+    "review": true,
+    "status": "Web kandidat: rucna provera",
+    "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
+    "first_seen": "2026-12-02T03:00:48.853025+00:00",
+    "last_seen": "2026-12-02T03:00:48.853025+00:00",
+    "last_checked": "2026-12-02T03:00:48.853025+00:00",
+    "scope": "local",
+    "source": "LinkedIn",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
   }
 }
