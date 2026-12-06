@@ -25,11 +25,11 @@
       "Muenchen se pominje; radijus 15 km NIJE potvrdjen"
     ],
     "review": true,
-    "status": "Stari web kandidat: nije ponovo pronadjen",
+    "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-10-15T12:17:46.087922+00:00",
-    "last_seen": "2026-12-01T06:15:15.842435+00:00",
-    "last_checked": "2026-12-01T06:15:15.842435+00:00",
+    "last_seen": "2026-12-06T02:27:45.015572+00:00",
+    "last_checked": "2026-12-06T02:27:45.015572+00:00",
     "scope": "local",
     "source": "Indeed",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
@@ -1217,11 +1217,11 @@
       "Potpuni remote i pravo rada iz Nemacke proveriti"
     ],
     "review": true,
-    "status": "Stari web kandidat: nije ponovo pronadjen",
+    "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-11-11T09:35:47.523379+00:00",
-    "last_seen": "2026-12-04T03:39:03.976973+00:00",
-    "last_checked": "2026-12-04T03:39:03.976973+00:00",
+    "last_seen": "2026-12-06T02:27:45.015572+00:00",
+    "last_checked": "2026-12-06T02:27:45.015572+00:00",
     "scope": "national",
     "source": "Indeed",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
