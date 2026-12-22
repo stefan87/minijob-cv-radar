@@ -25,11 +25,11 @@
       "Muenchen se pominje; radijus 15 km NIJE potvrdjen"
     ],
     "review": true,
-    "status": "Stari web kandidat: nije ponovo pronadjen",
+    "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-10-15T12:17:46.087922+00:00",
-    "last_seen": "2026-12-21T07:58:38.694075+00:00",
-    "last_checked": "2026-12-21T07:58:38.694075+00:00",
+    "last_seen": "2026-12-22T00:49:19.802758+00:00",
+    "last_checked": "2026-12-22T00:49:19.802758+00:00",
     "scope": "local",
     "source": "Indeed",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
@@ -165,11 +165,11 @@
       "Potpuni remote i pravo rada iz Nemacke proveriti"
     ],
     "review": true,
-    "status": "Stari web kandidat: nije ponovo pronadjen",
+    "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-10-15T12:17:46.087922+00:00",
-    "last_seen": "2026-12-21T01:38:15.420848+00:00",
-    "last_checked": "2026-12-21T01:38:15.420848+00:00",
+    "last_seen": "2026-12-22T00:49:19.802758+00:00",
+    "last_checked": "2026-12-22T00:49:19.802758+00:00",
     "scope": "national",
     "source": "Jooble",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
@@ -445,11 +445,11 @@
       "Muenchen se pominje; radijus 15 km NIJE potvrdjen"
     ],
     "review": true,
-    "status": "Stari web kandidat: nije ponovo pronadjen",
+    "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-10-16T22:09:37.762795+00:00",
-    "last_seen": "2026-12-21T01:38:15.420848+00:00",
-    "last_checked": "2026-12-21T01:38:15.420848+00:00",
+    "last_seen": "2026-12-22T00:49:19.802758+00:00",
+    "last_checked": "2026-12-22T00:49:19.802758+00:00",
     "scope": "local",
     "source": "Jooble",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
@@ -1785,6 +1785,41 @@
     "last_checked": "2026-12-21T07:58:38.694075+00:00",
     "scope": "local",
     "source": "Kleinanzeigen",
+    "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
+  },
+  "web:3eee388b25af02390588228b": {
+    "id": "web:3eee388b25af02390588228b",
+    "title": "Dringend! Minijob 100% Remote Jobs (mit Gehaltsangabe ...",
+    "company": "Nije potvrdjeno; izvor: Jooble",
+    "location": "Nemacka / remote: proveriti",
+    "distance_km": null,
+    "work_mode": "Remote kandidat: proveriti",
+    "job_type": "Minijob pomenut u indeksu: proveriti",
+    "required_skills": "Nisu preuzeti puni uslovi; otvori original",
+    "matched_skills": [
+      "support"
+    ],
+    "schedule_evidence": [],
+    "remote_evidence": [],
+    "language_and_licence": [],
+    "pay": "Nije potvrdjeno",
+    "published": "",
+    "source_url": "https://de.jooble.org/stellenangebote-minijob-100%-remote",
+    "apply_url": "https://de.jooble.org/stellenangebote-minijob-100%-remote",
+    "apply_type": "Rezultat sa Jooble; moze biti oglas ili lista rezultata",
+    "warnings": [
+      "Rezultat web pretrage, ne provereni aktivni oglas",
+      "Kompanija, tip ugovora i uslovi nisu nezavisno potvrdjeni",
+      "Potpuni remote i pravo rada iz Nemacke proveriti"
+    ],
+    "review": true,
+    "status": "Web kandidat: rucna provera",
+    "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
+    "first_seen": "2026-12-22T00:49:19.802758+00:00",
+    "last_seen": "2026-12-22T00:49:19.802758+00:00",
+    "last_checked": "2026-12-22T00:49:19.802758+00:00",
+    "scope": "national",
+    "source": "Jooble",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
   }
 }
