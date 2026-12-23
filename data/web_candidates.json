@@ -28,8 +28,8 @@
     "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-10-15T12:17:46.087922+00:00",
-    "last_seen": "2026-12-23T07:48:12.304181+00:00",
-    "last_checked": "2026-12-23T07:48:12.304181+00:00",
+    "last_seen": "2026-12-23T15:17:27.995400+00:00",
+    "last_checked": "2026-12-23T15:17:27.995400+00:00",
     "scope": "local",
     "source": "Indeed",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
@@ -133,8 +133,8 @@
     "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-10-15T12:17:46.087922+00:00",
-    "last_seen": "2026-12-23T07:48:12.304181+00:00",
-    "last_checked": "2026-12-23T07:48:12.304181+00:00",
+    "last_seen": "2026-12-23T15:17:27.995400+00:00",
+    "last_checked": "2026-12-23T15:17:27.995400+00:00",
     "scope": "local",
     "source": "Jooble",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
@@ -448,8 +448,8 @@
     "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-10-16T22:09:37.762795+00:00",
-    "last_seen": "2026-12-23T07:48:12.304181+00:00",
-    "last_checked": "2026-12-23T07:48:12.304181+00:00",
+    "last_seen": "2026-12-23T15:17:27.995400+00:00",
+    "last_checked": "2026-12-23T15:17:27.995400+00:00",
     "scope": "local",
     "source": "Jooble",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
@@ -937,7 +937,7 @@
       "Muenchen se pominje; radijus 15 km NIJE potvrdjen"
     ],
     "review": true,
-    "status": "Web kandidat: rucna provera",
+    "status": "Stari web kandidat: nije ponovo pronadjen",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-10-29T00:05:25.884412+00:00",
     "last_seen": "2026-12-23T07:48:12.304181+00:00",
@@ -1501,8 +1501,8 @@
     "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-11-25T05:06:35.704700+00:00",
-    "last_seen": "2026-12-23T07:48:12.304181+00:00",
-    "last_checked": "2026-12-23T07:48:12.304181+00:00",
+    "last_seen": "2026-12-23T15:17:27.995400+00:00",
+    "last_checked": "2026-12-23T15:17:27.995400+00:00",
     "scope": "national",
     "source": "Indeed",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
@@ -1606,8 +1606,8 @@
     "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-12-12T11:33:50.907309+00:00",
-    "last_seen": "2026-12-23T07:48:12.304181+00:00",
-    "last_checked": "2026-12-23T07:48:12.304181+00:00",
+    "last_seen": "2026-12-23T15:17:27.995400+00:00",
+    "last_checked": "2026-12-23T15:17:27.995400+00:00",
     "scope": "local",
     "source": "LinkedIn",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
@@ -1781,8 +1781,8 @@
     "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-12-18T08:55:59.091578+00:00",
-    "last_seen": "2026-12-23T07:48:12.304181+00:00",
-    "last_checked": "2026-12-23T07:48:12.304181+00:00",
+    "last_seen": "2026-12-23T15:17:27.995400+00:00",
+    "last_checked": "2026-12-23T15:17:27.995400+00:00",
     "scope": "local",
     "source": "Kleinanzeigen",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
@@ -1816,10 +1816,45 @@
     "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-12-22T00:49:19.802758+00:00",
-    "last_seen": "2026-12-23T07:48:12.304181+00:00",
-    "last_checked": "2026-12-23T07:48:12.304181+00:00",
+    "last_seen": "2026-12-23T15:17:27.995400+00:00",
+    "last_checked": "2026-12-23T15:17:27.995400+00:00",
     "scope": "national",
     "source": "Jooble",
+    "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
+  },
+  "web:ecabf9a0ce395a264b2005b6": {
+    "id": "web:ecabf9a0ce395a264b2005b6",
+    "title": "It Minijob, Jobs | kleinanzeigen.de",
+    "company": "Nije potvrdjeno; izvor: Kleinanzeigen",
+    "location": "Muenchen: tekstualni signal",
+    "distance_km": null,
+    "work_mode": "Nije potvrdjeno",
+    "job_type": "Minijob pomenut u indeksu: proveriti",
+    "required_skills": "Nisu preuzeti puni uslovi; otvori original",
+    "matched_skills": [
+      "support"
+    ],
+    "schedule_evidence": [],
+    "remote_evidence": [],
+    "language_and_licence": [],
+    "pay": "Nije potvrdjeno",
+    "published": "",
+    "source_url": "https://www.kleinanzeigen.de/s-jobs/it-minijob/k0c102",
+    "apply_url": "https://www.kleinanzeigen.de/s-jobs/it-minijob/k0c102",
+    "apply_type": "Rezultat sa Kleinanzeigen; moze biti oglas ili lista rezultata",
+    "warnings": [
+      "Rezultat web pretrage, ne provereni aktivni oglas",
+      "Kompanija, tip ugovora i uslovi nisu nezavisno potvrdjeni",
+      "Muenchen se pominje; radijus 15 km NIJE potvrdjen"
+    ],
+    "review": true,
+    "status": "Web kandidat: rucna provera",
+    "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
+    "first_seen": "2026-12-23T15:17:27.995400+00:00",
+    "last_seen": "2026-12-23T15:17:27.995400+00:00",
+    "last_checked": "2026-12-23T15:17:27.995400+00:00",
+    "scope": "local",
+    "source": "Kleinanzeigen",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
   }
 }
