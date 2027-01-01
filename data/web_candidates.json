@@ -25,11 +25,11 @@
       "Muenchen se pominje; radijus 15 km NIJE potvrdjen"
     ],
     "review": true,
-    "status": "Stari web kandidat: nije ponovo pronadjen",
+    "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-10-15T12:17:46.087922+00:00",
-    "last_seen": "2026-12-31T14:58:50.967192+00:00",
-    "last_checked": "2026-12-31T14:58:50.967192+00:00",
+    "last_seen": "2027-01-01T02:03:18.850530+00:00",
+    "last_checked": "2027-01-01T02:03:18.850530+00:00",
     "scope": "local",
     "source": "Indeed",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
@@ -130,11 +130,11 @@
       "Muenchen se pominje; radijus 15 km NIJE potvrdjen"
     ],
     "review": true,
-    "status": "Stari web kandidat: nije ponovo pronadjen",
+    "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-10-15T12:17:46.087922+00:00",
-    "last_seen": "2026-12-31T14:58:50.967192+00:00",
-    "last_checked": "2026-12-31T14:58:50.967192+00:00",
+    "last_seen": "2027-01-01T02:03:18.850530+00:00",
+    "last_checked": "2027-01-01T02:03:18.850530+00:00",
     "scope": "local",
     "source": "Jooble",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
@@ -445,11 +445,11 @@
       "Muenchen se pominje; radijus 15 km NIJE potvrdjen"
     ],
     "review": true,
-    "status": "Stari web kandidat: nije ponovo pronadjen",
+    "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-10-16T22:09:37.762795+00:00",
-    "last_seen": "2026-12-31T14:58:50.967192+00:00",
-    "last_checked": "2026-12-31T14:58:50.967192+00:00",
+    "last_seen": "2027-01-01T02:03:18.850530+00:00",
+    "last_checked": "2027-01-01T02:03:18.850530+00:00",
     "scope": "local",
     "source": "Jooble",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
@@ -878,7 +878,7 @@
   },
   "web:14319b2a8a3e7a52fdd39398": {
     "id": "web:14319b2a8a3e7a52fdd39398",
-    "title": "Stellenanzeigen-Preise & Pakete im Vergleich - meinestadt.demeinestadt.de App | Jobs, Immobilien, Events, lokale InfosAusbildungsstelle: Ausbildungsplatz Elektroniker für Geräte ...Sie sucht Ihn | Kostenlose Singlebörse Deutschland | Frauen ...Stellenangebot: Produkttester (m/w/d) im Minijob oder in ...",
+    "title": "Stellenanzeigen-Preise & Pakete im Vergleich - meinestadt.demeinestadt.de App | Jobs, Immobilien, Events, lokale InfosAusbildungsstelle: Ausbildungsplatz Elektroniker für Geräte ...Ausbildungsstelle: Duales Studium Wirtschaftsinformatik ...Stellenangebot: Produkttester (m/w/d) im Minijob oder in ...",
     "company": "Nije potvrdjeno; izvor: meinestadt",
     "location": "Nemacka / remote: proveriti",
     "distance_km": null,
@@ -902,11 +902,11 @@
       "Potpuni remote i pravo rada iz Nemacke proveriti"
     ],
     "review": true,
-    "status": "Stari web kandidat: nije ponovo pronadjen",
+    "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-10-28T19:56:40.011917+00:00",
-    "last_seen": "2026-12-31T14:58:50.967192+00:00",
-    "last_checked": "2026-12-31T14:58:50.967192+00:00",
+    "last_seen": "2027-01-01T02:03:18.850530+00:00",
+    "last_checked": "2027-01-01T02:03:18.850530+00:00",
     "scope": "national",
     "source": "meinestadt",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
@@ -1474,7 +1474,7 @@
   },
   "web:4164dfda140a4dcfb2bab14b": {
     "id": "web:4164dfda140a4dcfb2bab14b",
-    "title": "Minijob Remote Support Jobs - 25. Dezember 2026 ... - Indeed",
+    "title": "Minijob Remote Support Jobs - 31. Dezember 2026 ... - Indeed",
     "company": "Nije potvrdjeno; izvor: Indeed",
     "location": "Nemacka / remote: proveriti",
     "distance_km": null,
@@ -1498,11 +1498,11 @@
       "Potpuni remote i pravo rada iz Nemacke proveriti"
     ],
     "review": true,
-    "status": "Stari web kandidat: nije ponovo pronadjen",
+    "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-11-25T05:06:35.704700+00:00",
-    "last_seen": "2026-12-31T14:58:50.967192+00:00",
-    "last_checked": "2026-12-31T14:58:50.967192+00:00",
+    "last_seen": "2027-01-01T02:03:18.850530+00:00",
+    "last_checked": "2027-01-01T02:03:18.850530+00:00",
     "scope": "national",
     "source": "Indeed",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
@@ -1708,11 +1708,11 @@
       "Potpuni remote i pravo rada iz Nemacke proveriti"
     ],
     "review": true,
-    "status": "Stari web kandidat: nije ponovo pronadjen",
+    "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-12-18T02:48:35.709763+00:00",
-    "last_seen": "2026-12-31T14:58:50.967192+00:00",
-    "last_checked": "2026-12-31T14:58:50.967192+00:00",
+    "last_seen": "2027-01-01T02:03:18.850530+00:00",
+    "last_checked": "2027-01-01T02:03:18.850530+00:00",
     "scope": "national",
     "source": "Indeed",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
@@ -1743,11 +1743,11 @@
       "Muenchen se pominje; radijus 15 km NIJE potvrdjen"
     ],
     "review": true,
-    "status": "Stari web kandidat: nije ponovo pronadjen",
+    "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-12-18T08:55:59.091578+00:00",
-    "last_seen": "2026-12-31T14:58:50.967192+00:00",
-    "last_checked": "2026-12-31T14:58:50.967192+00:00",
+    "last_seen": "2027-01-01T02:03:18.850530+00:00",
+    "last_checked": "2027-01-01T02:03:18.850530+00:00",
     "scope": "local",
     "source": "Kleinanzeigen",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
@@ -1778,11 +1778,11 @@
       "Muenchen se pominje; radijus 15 km NIJE potvrdjen"
     ],
     "review": true,
-    "status": "Stari web kandidat: nije ponovo pronadjen",
+    "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-12-18T08:55:59.091578+00:00",
-    "last_seen": "2026-12-31T14:58:50.967192+00:00",
-    "last_checked": "2026-12-31T14:58:50.967192+00:00",
+    "last_seen": "2027-01-01T02:03:18.850530+00:00",
+    "last_checked": "2027-01-01T02:03:18.850530+00:00",
     "scope": "local",
     "source": "Kleinanzeigen",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
@@ -1813,11 +1813,11 @@
       "Potpuni remote i pravo rada iz Nemacke proveriti"
     ],
     "review": true,
-    "status": "Stari web kandidat: nije ponovo pronadjen",
+    "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-12-22T00:49:19.802758+00:00",
-    "last_seen": "2026-12-31T14:58:50.967192+00:00",
-    "last_checked": "2026-12-31T14:58:50.967192+00:00",
+    "last_seen": "2027-01-01T02:03:18.850530+00:00",
+    "last_checked": "2027-01-01T02:03:18.850530+00:00",
     "scope": "national",
     "source": "Jooble",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
@@ -1848,11 +1848,11 @@
       "Muenchen se pominje; radijus 15 km NIJE potvrdjen"
     ],
     "review": true,
-    "status": "Stari web kandidat: nije ponovo pronadjen",
+    "status": "Web kandidat: rucna provera",
     "description_excerpt": "Nije preuzet pun opis. Otvori izvor i proveri uslove.",
     "first_seen": "2026-12-23T15:17:27.995400+00:00",
-    "last_seen": "2026-12-31T14:58:50.967192+00:00",
-    "last_checked": "2026-12-31T14:58:50.967192+00:00",
+    "last_seen": "2027-01-01T02:03:18.850530+00:00",
+    "last_checked": "2027-01-01T02:03:18.850530+00:00",
     "scope": "local",
     "source": "Kleinanzeigen",
     "link_check": "Link iz indeksa; HTTP, aktivnost i spam nisu provereni"
